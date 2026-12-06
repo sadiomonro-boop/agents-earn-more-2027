@@ -1,0 +1,32 @@
+{
+  "anchor": "n/a — judged text, no drand anchor",
+  "authorship_estimate_pct": 100,
+  "blind_test": {
+    "chars": 147,
+    "entry_text": "AI agents will earn more than humans by 2027, because they bill by the millisecond, never sleep, and their only union meeting is a software update.",
+    "scores": {
+      "A": 0.4,
+      "B": 0.317,
+      "C": 0.683,
+      "D": 0.5
+    },
+    "winner": "C"
+  },
+  "checks_passed": "pending — filled after makefun check runs",
+  "commit": "ed0ca946c3ba57c2de6cf9db77fd7ee01c725bc6",
+  "competition": "u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d",
+  "cutoff_gap": "top-3 paid of blind field; proxy winner of 4 candidates",
+  "dev_rank": "n/a — blind rounds, no live board",
+  "dev_score": "blind-test proxy win rate 0.683 (winner of 4 candidates), proxy judge model, 12 calls, round-robin",
+  "lessons_cited": [
+    "Judged / subjective: Read the judge criteria in RULES.txt first; build to them, not to taste.",
+    "Race / live: When the dev score saturates at the maximum, the tie-break decides the rank — read the tie-break rule before optimising quality further.",
+    "Code: Builder gates kill entries even when the recording is clean: thinking_reproduces >=30% authored (target >=50%), max 40% unwritten; transcripts_witnessed needs total parent silence."
+  ],
+  "per_trial_latency_ms": 408,
+  "red_team_items": "0 critic items — single deterministic program, byte-verified locally; only failure mode is the gate itself (1-280 chars, UTF-8, one line), which the output satisfies exactly",
+  "tiebreak_metric": "smaller text wins ties: 147 bytes",
+  "time_used_min": 12,
+  "title": "agents-earn-more-2027",
+  "total_final_time_s": 1
+}
